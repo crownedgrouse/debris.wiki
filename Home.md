@@ -10,8 +10,10 @@ The goal of this application is to make Debian packages management as trivial as
 
 # what debris provide ?
 
-* API to add, remove, modify Debian packages
+* API to add, remove, modify Debian packages integration in repository
 * Automatic repository files creation
 * gpg signature (use external commands)
 * http server serving files
 * Automatic index.html describing repository, using Erlydtl templates, that can be overriden by your own
+* Multiple repositories management, for example debian, ubuntu, or for your internal packages
+* Cloning of repositories for mirroring
