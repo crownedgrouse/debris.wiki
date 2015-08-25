@@ -1,8 +1,11 @@
 # Configuration
 
 ## Global configuration variables
-`name` (type) : Default value [, Possible values | ...]    
+
+`name` (type) : _Default value [, Possible values | ...]_    
 Description
+
+### Mandatory variables
 
 * `address` (string) : _"0.0.0.0"_   
 Bind address.
@@ -21,6 +24,12 @@ If older stable repositories is needed to be kept available, usage is to add end
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
 
+### Optional variables
+
+* `fqdn` (string) : _{Hostname}:{port}_  
+Fully qualified domain name to be displayed in index.html.   
+Needed if `debris` must be exposed to Internet and is running behind a proxy or is NATed by a firewall.   
+Example :  http://**deb.mydomain.org**/debian while `debris` running in fact on http://**my.localdomain.priv:8000**/debian .
 
 ## Override-able configuration variables
 
