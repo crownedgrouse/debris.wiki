@@ -1,6 +1,6 @@
 Welcome to the debris wiki!
 
-# What is debris ?
+# What is `debris` ?
 
 `debris` is an Erlang/OTP application to manage, serve and even mirror Debian packages repositories.
 
