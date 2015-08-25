@@ -35,7 +35,7 @@ Path to your gpg binary. For security reason, path must be absolute.
 Mandatory if gpg signature needed.
 * `gpg_user` (string) :    
  A valid gpg user or key identifier.
-* `gpg_passphase_file` (string) :    
+* `gpg_passphrase_file` (string) :    
 Path to the file containing passphrase for your gpg key. This file must be readable for user running the debris' Erlang node.
 MUST not be under `document_root` or `debris` won't start, for obvious security reason.
 
@@ -44,8 +44,12 @@ MUST not be under `document_root` or `debris` won't start, for obvious security 
 
 Some variables can be overridden if necessary per repository, otherwise global variable apply.
 
-* suites
-* components
+* `suites`
+* `components`
+* `fqdn`
+* `gpg_binary`
+* `gpg_user`
+* `gpg_passphrase_file`
 
 ### Example
 ```
