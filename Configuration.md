@@ -29,7 +29,16 @@ List of components ("contrib" as another example)
 * `fqdn` (string) : _{Hostname}:{port}_  
 Fully qualified domain name to be displayed in index.html.   
 Needed if `debris` must be exposed to Internet and is running behind a proxy or is NATed by a firewall.   
-Example :  http://**deb.mydomain.org**/debian while `debris` running in fact on http://**my.localdomain.priv:8000**/debian .
+Example :  http://**deb.mydomain.org**/debian while `debris` running in fact in DMZ/LAN on http://**my.localdomain.priv:8000**/debian .
+* `gpg_binary` (string) :   
+Path to your gpg binary. For security reason, path must be absolute.   
+Mandatory if gpg signature needed.
+* `gpg_user` (string) :    
+ A valid gpg user or key identifier.
+* `gpg_passphase_file` (string) :    
+Path to the file containing passphrase for your gpg key. This file must be readable for user running the debris' Erlang node.
+MUST not be under `document_root` or `debris` won't start, for obvious security reason.
+
 
 ## Override-able configuration variables
 
@@ -37,5 +46,25 @@ Some variables can be overridden if necessary per repository, otherwise global v
 
 * suites
 * components
+
+### Example
+```
+[ % Configuration example  
+{debris,    
+         [ {address, "0.0.0.0"}    
+          ,{backend, inets}   
+          ,{document_root, "/var/www/"}     
+          ,{port, 8888}    
+          ,{fqdn, "my.domain.org" } % Public server name exposed   
+          ,{repositories, [debian, "ubuntu"]} % Either atom or string list 
+          % Override default values for Ubuntu   
+          ,{ubuntu, [ % Key must be an atom even if declared as a string in 'repositories'   
+                          {suites, ["unstable", "testing", "stable", "oldstable"]}  
+                         ,{components, ["main", "contrib"]}   
+                    ] }   
+         ]}   
+]. 
+``` 
+
 
  
