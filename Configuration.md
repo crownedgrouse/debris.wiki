@@ -11,8 +11,9 @@ Description
 Bind address.
 * `port` (integer) : _8000_    
 Listen port.
-* `backend` (atom) : _inets , inets | cowboy_   
-List of available `simple_bridge` backends.
+* `backend` (atom) : _inets , inets | cowboy | none_   
+List of available `simple_bridge` backends.   
+`none` disable `simple_bridge` HTTP server start, allowing to serve the repositories as static files by any external http/ftp server.
 * `document_root` (string) : _"priv/www"_   
 HTTP document root.
 * `repositories` (atom or string list) : _["debian"]_    
