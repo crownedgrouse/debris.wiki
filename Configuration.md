@@ -40,10 +40,18 @@ Mandatory if gpg signature needed.
 Path to the file containing passphrase for your gpg key. This file must be readable for user running the debris' Erlang node.
 MUST not be under `document_root` or `debris` won't start, for obvious security reason.
 
+
 ### _"If you know what you are doing"_ variables
 
-* `description` () :    
-Description in Release file(s) for a suite. Mainly for private .deb repositories .   
+* `origin` (string) :    
+Origin in Release file(s) for suite(s).     
+An usual automatic origin is forged otherwise.
+* `label` (string) :    
+Label in Release file(s) for suite(s).     
+An usual automatic label is forged otherwise.
+* `description` (string) :    
+Description in Release file(s) for suite(s).     
+Mainly for private .deb repositories .   
 An usual automatic description is forged otherwise.
 
 ## Override-able configuration variables
@@ -56,6 +64,9 @@ Some variables can be overridden if necessary per repository, otherwise global v
 * `gpg_binary`
 * `gpg_user`
 * `gpg_passphrase_file`
+* `origin`
+* `label`
+* `description`
 
 ### Example
 ```
