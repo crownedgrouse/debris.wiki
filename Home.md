@@ -9,7 +9,7 @@ Non Erlang http servers can even be used, like Apache, Nginx, by not starting th
 
 The goal of this application is to make Debian packages management as trivial as possible, even for newbies, but also professional.
 
-# What `debris` provide ?
+# What `debris` provides ?
 
 * API to add, remove, modify Debian packages integration in repository
 * Automatic repository files creation
