@@ -21,7 +21,7 @@ List of Debian packages repositories.
 * `suites` (string list) : _["unstable", "testing", "stable"]_   
 List of suites.   
 Values must follow release lifecycle, from left to right.   
-If older stable repositories is needed to be kept available, usage is to add end to the list "oldstable" "oldoldstable" etc.
+If older stable repositories are needed to be kept available, usage is to add end to the list "oldstable" "oldoldstable" etc.
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
 
