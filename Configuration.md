@@ -17,7 +17,7 @@ List of available `simple_bridge` backends.
 * `document_root` (string) : _"priv/www"_   
 HTTP document root.
 * `repositories` (atom or string list) : _["private"]_    
-List of Debian packages repositories.
+List of Debian packages repositories.    
 **Important ** : "debian" and "ubuntu" (as well written as atoms) are special repositories. 
 * `suites` (string list) : _["unstable", "testing", "stable"]_   
 List of suites.   
