@@ -16,4 +16,5 @@ The goal of this application is to make Debian packages management as trivial as
 * GPG signature (use external commands)
 * Http server serving files
 * Automatic index.html describing repository, using Erlydtl templates, that can be overridden by your own
-* Multiple repositories management, for example debian, ubuntu, or for your private .deb packages
+* Multiple repositories management, mainly for your private .deb packages
+* Special behaviour for repositories called "debian" and "ubuntu" (See "Official repositories") 
