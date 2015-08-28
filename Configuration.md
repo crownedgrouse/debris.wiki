@@ -18,7 +18,7 @@ List of available `simple_bridge` backends.
 HTTP document root.
 * `repositories` (atom or string list) : _["private"]_    
 List of Debian packages repositories.    
-**Important** : "debian" and "ubuntu" (as well written as atoms) are special repositories. 
+**Important** : "debian" and "ubuntu" (as well written as atoms) are special repositories. [See](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
 * `suites` (string list) : _["unstable", "testing", "stable"]_   
 List of suites.   
 Values must follow release lifecycle, from left to right.   
