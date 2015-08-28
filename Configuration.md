@@ -16,8 +16,9 @@ List of available `simple_bridge` backends.
 `none` disable `simple_bridge` HTTP server start, allowing to serve the repositories as static files by any external http/ftp server.
 * `document_root` (string) : _"priv/www"_   
 HTTP document root.
-* `repositories` (atom or string list) : _["debian"]_    
+* `repositories` (atom or string list) : _["private"]_    
 List of Debian packages repositories.
+**Important ** : "debian" and "ubuntu" (as well written as atoms) are special repositories. 
 * `suites` (string list) : _["unstable", "testing", "stable"]_   
 List of suites.   
 Values must follow release lifecycle, from left to right.   
