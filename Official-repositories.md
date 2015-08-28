@@ -3,7 +3,8 @@
 `debris` was mainly created to manage and serve private .deb packages.   
 For example : 
 * Deploy private packages inside a company LAN
-* Supplier allowing customers to download packages
+* Software editor allowing customers to download packages
+* Open-source editor
 
 In order not to interfere with official debian family releases, "debian" and "ubuntu" values in `repositories` configuration variable are treated differently. This is why default value is "private".
 
