@@ -1,0 +1,14 @@
+# Official repositories
+
+`debris` was mainly created to manage and serve private .deb packages.   
+For example : 
+* Deploy private package inside a company LAN
+* Supplier allowing customers to download packages
+
+In order not to interfere with official debian family releases, "debian" and "ubuntu" values in `repositories` configuration variable are treated differently. This is why default value is "private".
+
+Using this values "debian" and "ubuntu" will ask `debris` to simply serve the files and won't do any package management. A mirror of official repositories is expected to be there.
+
+`debris` do not clone official repositories itself, it's up to you to do it by the mean you prefers, and probably with Debian maintainers team agreement.
+
+If you are Debian maintainer and you are wanting to evaluate `debris` (who knows ! :>) ...), please contact me, I will explain how to remove this constraint.
