@@ -17,4 +17,4 @@ The goal of this application is to make Debian packages management as trivial as
 * Http server serving files
 * Automatic index.html describing repository, using Erlydtl templates, that can be overridden by your own
 * Multiple repositories management, mainly for your private .deb packages
-* Special behaviour for repositories called "debian" and "ubuntu" (See "Official repositories") 
+* Special behaviour for repositories called "debian" and "ubuntu" [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
