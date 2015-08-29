@@ -28,7 +28,7 @@ List of Debian packages repositories.
 List of (main) suites.   
 Values must follow release lifecycle, from left to right.   
 If older stable repositories are needed to be kept available, usage is to add end to the list "oldstable" "oldoldstable" etc.  
-Suite written as atom are considered stand-alone suite and do not belong to normal release lifecycle, for example 'experimental'. Those special suites are not installed automatically by setting : 'NotAutomatic: yes' in Release files.
+Suite written as atom is considered stand-alone suite and do not belong to normal release lifecycle, for example 'experimental'. Those special suites are not installed automatically by setting : 'NotAutomatic: yes' in Release files.
 
 * `extras` (atom or string list) : _[]_    
 List of extras suites linked to each main (string) suites except first one, generally "unstable" suite.    
