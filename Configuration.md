@@ -41,7 +41,7 @@ Mandatory if gpg signature needed.
 Path to the file containing passphrase for your gpg key. This file must be readable for user running the debris' Erlang node.
 MUST not be under `document_root` or `debris` won't start, for obvious security reason.
 * `mode` (atom) : _d , d | u_   
-Debian (d) and Ubuntu (u) repositories are slightly different, mainly in Codename use.   
+Debian (_d_) and Ubuntu (_u_) repositories are slightly different, mainly in Codename use.   
 By setting this variable you can choose between both mode. 
 
 
