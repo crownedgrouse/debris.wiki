@@ -9,20 +9,33 @@ Description
 
 * `address` (string) : _"0.0.0.0"_   
 Bind address.
+      
 * `port` (integer) : _8000_    
 Listen port.
+    
 * `backend` (atom) : _inets , inets | cowboy | none_   
 List of available `simple_bridge` backends.   
 `none` disable `simple_bridge` HTTP server start, allowing to serve the repositories as static files by any external http/ftp server.
+     
 * `document_root` (string) : _"priv/www"_   
 HTTP document root.
-* `repositories` (atom or string list) : _["private"]_    
+       
+* `repositories` (string list) : _["private"]_    
 List of Debian packages repositories.    
-**Important** : "debian" and "ubuntu" (as well written as atoms) are special repositories. [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
-* `suites` (string list) : _["unstable", "testing", "stable"]_   
-List of suites.   
+**Important** : "debian" and "ubuntu" are special repositories. [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
+     
+* `suites` (atom or string list) : _["unstable", "testing", "stable"]_   
+List of (main) suites.   
 Values must follow release lifecycle, from left to right.   
-If older stable repositories are needed to be kept available, usage is to add end to the list "oldstable" "oldoldstable" etc.
+If older stable repositories are needed to be kept available, usage is to add end to the list "oldstable" "oldoldstable" etc.  
+Suite written as atom are considered stand-alone suite and do not belong to normal release lifecycle, for example 'experimental'. Those special suites are not installed automatically by setting : 'NotAutomatic: yes' in Release files.
+
+* `extras` (atom or string list) : _[]_    
+List of extras suites linked to each main (string) suites except first one, generally "unstable" suite.    
+For example :  ["updates"] will also create "testing-updates" and "stable-updates".   
+Those suites are following automatically release lifecycle of main suites (packages in "stable-updates" are moving in "oldstable-updates" on rotation, etc.).   
+Extra suites written as atom propagate to main suite that packages should not be installed automatically, for example 'backport' .
+         
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
 
