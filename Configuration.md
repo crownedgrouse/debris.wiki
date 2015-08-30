@@ -20,7 +20,7 @@ List of available `simple_bridge` backends.
 * `document_root` (string) : _"priv/www"_   
 HTTP document root.
        
-* `repositories` (string list) : _["private"]_    
+* `repositories` (atom or string list) : _["private"]_    
 List of Debian packages repositories.    
 **Important** : "debian" and "ubuntu" are special repositories. [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
      
@@ -95,9 +95,9 @@ Some variables can be overridden if necessary per repository, otherwise global v
           ,{document_root, "/var/www/"}     
           ,{port, 8888}    
           ,{fqdn, "my.domain.org" } % Public server name exposed   
-          ,{repositories, [mydebian, "privubuntu"]} % Either atom or string list 
+          ,{repositories, ["mydebian", "privubuntu"]}
           % Override default values for privubuntu   
-          ,{privubuntu, [ % Key must be an atom even if declared as a string in 'repositories'   
+          ,{privubuntu, [ % Key must be an atom 
                           {suites, ["unstable", "testing", "stable", "oldstable"]}  
                          ,{components, ["main", "contrib"]}   
                     ] }   
