@@ -14,4 +14,6 @@ Using "debian" or "ubuntu" will ask `debris` to simply serve the files and won't
 
 Idea behind this is to discourage people to name their own repositories "debian" or "ubuntu" to avoid confusion, while allowing to have private official release mirror, inside a company LAN for example.
 
+Note : Official mirrors and private repositories (i.e not called "debian" or "ubuntu") can be managed by `debris` at same time.
+
 However, if you are Debian maintainer and wanting to evaluate `debris` (who knows !?...), or if you really know what you are doing, compile the project with `-DOFFICIAL` in order to remove this constraint.
