@@ -34,7 +34,8 @@ Suite written as atom is considered stand-alone suite and do not belong to norma
 List of extras suites linked to each main (string) suites except first one, generally "unstable" suite.    
 For example :  ["updates"] will also create "testing-updates" and "stable-updates".   
 Those suites are following automatically release lifecycle of main suites (packages in "stable-updates" are moving in "oldstable-updates" on rotation, etc.).   
-Extra suites written as atom propagate to main suite that packages should not be installed automatically, for example 'backports' .
+Extra suites written as atom propagate to main suite that packages should not be installed automatically, for example 'backports' .    
+Tip : if `extras` need to apply anyway to first suite, simply add a fake empty '' in head of `suites`.
          
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
