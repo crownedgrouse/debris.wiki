@@ -1,1 +1,1 @@
-![Debris' logo](https://raw.githubusercontent.com/crownedgrouse/debris/master/priv/images/debris_logo_small.jpg)
+                                      ![Debris' logo](https://raw.githubusercontent.com/crownedgrouse/debris/master/priv/images/debris_logo_small.jpg)
