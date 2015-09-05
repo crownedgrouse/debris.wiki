@@ -31,11 +31,15 @@ If older stable repositories are needed to be kept available, usage is to add en
 Suite written as atom is considered stand-alone suite and do not belong to normal release lifecycle, for example 'experimental'. Those special suites are not installed automatically by setting : 'NotAutomatic: yes' in Release files.
 
 * `extras` (atom or string list) : _[]_    
-List of extras suites linked to each main (string) suites except first one, generally "unstable" suite.    
+List of extras suites linked to each main suites except first one, generally "unstable" suite.    
 For example :  ["updates"] will also create "testing-updates" and "stable-updates".   
 Those suites are following automatically release lifecycle of main suites (packages in "stable-updates" are moving in "oldstable-updates" on rotation, etc.).   
 Extra suites written as atom propagate to main suite that packages should not be installed automatically, for example 'backports' .    
 Tip : if `extras` need to apply anyway to first suite, simply add a fake empty '' in head of `suites`.
+
+* `excludes` (string list) : _[]_    
+List of final suites to exclude after combination of main suites and extras suffixes.   
+Example : ["experimental-updates", "experimental-backports"]
          
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
