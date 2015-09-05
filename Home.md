@@ -1,4 +1,4 @@
-![Debris' logo](https://raw.githubusercontent.com/crownedgrouse/debris/master/priv/images/debris_logo_small.jpg)Welcome to the debris wiki!
+![Debris' logo](https://raw.githubusercontent.com/crownedgrouse/debris/master/priv/images/debris_logo_small.jpg)# Welcome to the debris wiki!
 
 # What is `debris` ?
 
