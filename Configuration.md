@@ -22,7 +22,7 @@ HTTP document root.
        
 * `repositories` (atom or string list) : _["private"]_    
 List of Debian packages repositories.    
-**Important** : "debian" and "ubuntu" are special repositories. [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
+**Important** : "debian" and "ubuntu" are special repositories. See [Official repositories](https://github.com/crownedgrouse/debris/wiki/Official-repositories)
      
 * `suites` (atom or string list) : _["unstable", "testing", "stable"]_   
 List of (main) suites.   
