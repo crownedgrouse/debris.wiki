@@ -102,9 +102,9 @@ Some variables can be overridden if necessary per repository, otherwise global v
           ,{document_root, "/var/www/"}     
           ,{port, 8888}    
           ,{fqdn, "my.domain.org" } % Public server name exposed   
-          ,{repositories, ["mydebian", "privubuntu"]}
-          % Override default values for privubuntu   
-          ,{privubuntu, [ % Key must be an atom 
+          ,{repositories, ["private", "corporate"]}
+          % Override default values for "corporate"   
+          ,{corporate, [ % Key must be an atom even if repository written as string
                           {suites, ["unstable", "testing", "stable", "oldstable"]}  
                          ,{components, ["main", "contrib"]}   
                     ] }   
