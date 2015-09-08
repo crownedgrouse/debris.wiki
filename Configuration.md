@@ -61,6 +61,8 @@ MUST not be under `document_root` or `debris` won't start, for obvious security 
 * `mode` (atom) : _d , d | u_   
 Debian (_d_) and Ubuntu (_u_) repositories are slightly different, mainly in Codename use.   
 By setting this variable you can choose between both mode. 
+* `index` (boolean) : true, true | false    
+Should debris create the index.html files, or not, for all repositories. Default to yes (true).   
 
 
 ### _"If you know what you are doing"_ variables
