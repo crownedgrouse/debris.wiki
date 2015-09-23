@@ -44,6 +44,12 @@ Example : ["experimental-updates", "experimental-backports"]
 * `components` (string list) : _["main"]_   
 List of components ("contrib" as another example)
 
+* `ssh` (boolean) : false, true | false    
+Start (true) or stop (false) the ssh access to `debut` clients.
+
+* `ssh_port` (integer) : 2222    
+Listen port for ssh server.
+
 ### Optional variables
 
 * `fqdn` (string) : _{Hostname}:{port}_  
