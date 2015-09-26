@@ -5,7 +5,7 @@ For security reason and easier administration, access to `debris` SSH server is 
 
 ## Creating system directory
 Your `debris` release will probably not running as root, by the way it is not recommended nor needed.    
-Thus, access to /etc/ssh/ directory will not be possible. `debris` needs its own ssh system directory.   
+Thus, access to `/etc/ssh/` directory will not be possible. `debris` needs its own ssh system directory.   
 For example, create the directory `~/.debris/etc/ssh/` .    
 Jump into it and create the server keys (Do not set any pass-phrase for both key ) :   
 ```
