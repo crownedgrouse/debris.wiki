@@ -22,7 +22,7 @@ When wanting to add a new comer, you simply have to add its public key to `~/.ss
 cat new_comer.pub >> ~/.ssh/authorized_keys
 ```
 This step only authenticate the client, but it is not sufficient. At this moment, the client will be dropped because no rights are linked to the client.    
-`debut` is needed for administration, but connection is done via usual Erlang node connection (same cookie). A good practice is to simple add a `debut` tool in `debris` home directory, sharing same secret cookie. User administration cannot be done remotely via SSH, but anyway, the administrator have to connect to `debris` environment in order to add a public key (see above), giving rights to a new comer can be done at same time.   
+`debut` is needed for administration, but connection is done via usual Erlang node connection (same cookie). A good practice is to simply add a `debut` tool in `debris` home directory, sharing same secret cookie. User administration cannot be done remotely via SSH, but anyway, the administrator have to connect to `debris` environment in order to add a public key (see above), giving rights to a new comer can be done at same time.   
 Another reason is that administrator can start/stop SSH server, doing this via SSH would result in shooting itself in the foot.    
 Giving rights to the new comer is done via `debut` administration command, see Wiki for this. The rights for a same user can be different depending repositories.
 
