@@ -35,3 +35,8 @@ Giving rights to the new comer is done via `debut` administration command, see W
 * Automatic client banning on unauthorized action (a user do not use `debut` but connect with ssh and try to do something nasty)
 * SSH access can be stopped independently 
 * Users can be unauthorized by administration command
+
+## Troubleshooting
+* "no hostkey alg" : SSH server do not find any key to use. Please check that `ssh_system_dir` is existing, containing `ssh_host_rsa_key` and `ssh_host_dsa_key`, only readable by `debris` release user.
+* "Permission denied (publickey)." : Your public key is not known by the SSH server. Check it is added to `~/.ssh/authorized_keys` (server side).
+* "Connection to x.x.x.x closed by remote host" : Either your public key is known but your are not allowed to connect or SSH server was stopped (intentionally or not).
