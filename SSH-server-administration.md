@@ -34,3 +34,4 @@ Giving rights to the new comer is done via `debut` administration command, see W
 * Clients actions are logged
 * Automatic client banning on unauthorized action (a user do not use `debut` but connect with ssh and try to do something nasty)
 * SSH access can be stopped independently 
+* Users can be unauthorized by administration command
