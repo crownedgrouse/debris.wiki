@@ -3,7 +3,8 @@
 ## Preamble
 `debris`' SSH server is started only if `{ssh, true}` is set in configuration.    
 Be sure also that listen port is free, default is 2222.
-For security reason and easier administration, access to `debris` SSH server is allowed only by public-key method.
+For security reason and easier administration, access to `debris` SSH server is allowed only by public-key method.    
+If ssh is enabled, shell becomes automatically restricted, even for relx console. 
 
 ## Creating system directory
 Your `debris` release will probably not running as root, by the way it is not recommended nor needed.    
