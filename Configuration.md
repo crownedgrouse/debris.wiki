@@ -45,7 +45,7 @@ Example : ["experimental-updates", "experimental-backports"]
 List of components ("contrib" as another example)
 
 * `ssh` (boolean) : false, true | false    
-Start (true) or stop (false) the ssh access to `debut` clients.
+Start (true) or stop (false) the ssh access to `debut` clients. If set to true, shell becomes automatically restricted, even for relx console.
 
 * `ssh_port` (integer) : 2222    
 Listen port for ssh server.
