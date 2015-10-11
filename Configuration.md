@@ -50,6 +50,9 @@ Start (true) or stop (false) the ssh access to `debut` clients.
 * `ssh_port` (integer) : 2222    
 Listen port for ssh server.
 
+* `admin_passwd` (string) : ""    
+Admin password for user rights administration. Administration will be unavailable if left empty. Password will be crypted injectively with SHA256 at application start (first application operation) and config key replaced in node memory, so that real password cannot be stolen at runtime. Administration in `debut` utility will ask for a password and this password will be crypted injectively with SHA256 by `debris` and compared to its admin password. 
+
 ### Optional variables
 
 * `fqdn` (string) : _{Hostname}:{port}_  
