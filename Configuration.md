@@ -50,9 +50,9 @@ Start (true) or stop (false) the ssh access to `debut` clients. If set to true, 
 * `ssh_port` (integer) : 2222    
 Listen port for ssh server.
 
-* `ssh_system_dir` (string) : "$HOME/.debris/etc/ssh"    
+* `ssh_system_dir` (string) : "$HOME/.debris/etc/ssh" or "/etc/ssh"   
 Directory of ssh system. Private keys must be copied or created here.
-By default under ".debris/etc/ssh" in `debris`'s home directory.
+By default under ".debris/etc/ssh" in `debris`'s home directory if $HOME is set, otherwise "/etc/ssh" (imply being root !).
 
 * `admin_passwd` (string) : ""    
 Admin password for user rights administration. Administration will be unavailable if left empty. Password will be crypted injectively with SHA256 at application start (first application operation) and config key replaced in node memory, so that real password cannot be stolen at runtime. Administration in `debut` utility will ask for a password and this password will be crypted injectively with SHA256 by `debris` and compared to its admin password. 
