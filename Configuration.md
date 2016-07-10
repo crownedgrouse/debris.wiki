@@ -90,7 +90,7 @@ An usual automatic label is forged otherwise.
 Description in Release file(s) for suite(s).     
 Mainly for private .deb repositories .   
 An usual automatic description is forged otherwise.
-* `priv_dir` (string | 'legacy') : _~/.debris/_
+* `priv_dir` (string | 'legacy') : _~/.debris/_   
 Directory where application data is stored. If atom 'legacy' is set, use the application `code:priv_dir/1`. Note that in all cases, a subdirectory named with current application version will be used under this base directory.
 Use it only for good reasons !
 
